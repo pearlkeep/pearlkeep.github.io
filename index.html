@@ -2,118 +2,266 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pearlkeep: Photo Library Tools for iPhone</title>
 <meta name="description" content="Shrink large videos, keep the best of similar shots and send copies without the location. Your photos never leave your iPhone.">
 <link rel="canonical" href="https://pearlkeep.app/">
+<meta property="og:site_name" content="Pearlkeep">
 <meta property="og:url" content="https://pearlkeep.app/">
 <meta property="og:title" content="Pearlkeep: Photo Library Tools for iPhone">
 <meta property="og:description" content="Shrink large videos, keep the best of similar shots and send copies without the location. Your photos never leave your iPhone.">
-<meta property="og:image" content="https://pearlkeep.app/img/share.png">
+<meta property="og:image" content="https://pearlkeep.app/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An iPhone with a photo library, standing in a coral shell. Make room in your photo library. You choose what goes.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0f5b74">
+<meta name="theme-color" content="#04070a">
+<meta name="color-scheme" content="dark">
 <meta name="apple-itunes-app" content="app-id=6849023666">
 <link rel="icon" href="/icon.png">
 <link rel="apple-touch-icon" href="/icon.png">
+<link rel="preload" as="image" type="image/avif" href="/img/app-july.avif" fetchpriority="high">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/home.css">
+<script src="/home.js" defer></script>
+<noscript><style>.deck, .strip, .shots .answers, .find input, .find label, .tries, .result, .screens { display: none !important; }</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Pearlkeep",
+  "url": "https://pearlkeep.app/",
+  "image": "https://pearlkeep.app/icon.png",
+  "description": "Shrink large videos, keep the best of similar shots and send copies without the location. Your photos never leave your iPhone.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "iOS 26.1 or later",
+  "installUrl": "https://apps.apple.com/app/id6849023666",
+  "offers": [
+    { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Pearlkeep Pro, yearly", "price": "24.99", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Pearlkeep Pro, monthly", "price": "4.99", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Pearlkeep Pro, Lifetime", "price": "39.99", "priceCurrency": "USD" }
+  ]
+}
+</script>
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to the content</a>
 <header class="top">
 <a class="brand" href="/"><img src="/icon.png" width="32" height="32" alt=""> Pearlkeep</a>
-<nav aria-label="Main"><a href="/get/">Get the app</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+<nav aria-label="Main"><a href="/support/">Support</a><a class="button small" href="/get/">Get the app</a></nav>
 </header>
-<main>
+<main id="main">
+
 <section class="hero">
 <div class="wrap">
-<div>
-<img class="shell" src="/img/shell.webp" width="480" height="480" alt="">
-<h1>Take care of your photo library. You choose what goes.</h1>
-<p class="lead">Pearlkeep shrinks large videos, puts similar shots side by side and makes a clean copy to send. It works on your iPhone, and selects nothing for you.</p>
+<div class="say">
+<h1><span>Make room in your photo library.</span> <span>You choose what goes.</span></h1>
+<p class="lead">Shrink large videos, keep the best of similar shots, and send photos without the location. An iPhone app that selects nothing for you.</p>
 <div class="download">
 <div>
 <a class="button" href="https://apps.apple.com/app/id6849023666">Get it on the App Store</a>
-<p>Free to start. For iPhone with iOS 26.1 or later.</p>
+<p>Free to start. No account, no ads.<br>For iPhone with iOS 26.1 or later.</p>
 </div>
-<div class="scan"><img src="/img/get.svg" width="112" height="112" alt="QR code that opens Pearlkeep in the App Store"><p>On a computer? Scan it with your iPhone.</p></div>
+<div class="scan"><img src="/img/get.svg" width="104" height="104" alt="QR code that opens Pearlkeep in the App Store"><p>On a computer? Scan it with your iPhone.</p></div>
 </div>
 </div>
-<img class="phone" src="/img/library.webp" width="660" height="1434" alt="The Library screen: the size of the photo library by kind, and the groups that take the most space">
+<div class="shell">
+<img class="back" src="/img/shell-back.avif" width="1200" height="1200" alt="">
+<img class="photo p1" src="/img/card-2378.avif" width="780" height="1040" alt="">
+<img class="photo p2" src="/img/card-2438.avif" width="780" height="1040" alt="">
+<img class="photo p3" src="/img/card-2417.avif" width="780" height="1040" alt="">
+<img class="photo p4" src="/img/card-2479.avif" width="780" height="1040" alt="">
+<img class="phone" src="/img/app-july.avif" width="840" height="1825" fetchpriority="high" alt="Pearlkeep on an iPhone: the photos of one month, with similar shots, screenshots and videos in groups">
+<img class="front" src="/img/shell-front.avif" width="1200" height="1200" alt="">
 </div>
-</section>
-
-<section class="jobs">
-<div class="wrap job">
-<div>
-<h2>Smaller videos, checked before the original goes</h2>
-<p>Pearlkeep writes a smaller copy and reads it back. It compares the date, location, favorite and albums with the original. Only then does the original move to the Bin.</p>
-<p>If anything differs, both videos stay, and Pearlkeep tells you what it was.</p>
-</div>
-<img class="phone" src="/img/receipt.webp" width="660" height="1434" alt="The receipt of a finished shrink, with the size before and after and what was kept" loading="lazy">
-</div>
-<div class="wrap job flip">
-<div>
-<h2>Similar shots and extra takes, side by side</h2>
-<p>Bursts, near-equal photos and repeated videos are shown together. Compare them, then keep one, all of them, or the ones you pick.</p>
-<p>Come back after a trip and review only what is new since last time.</p>
-</div>
-<img class="phone" src="/img/takes.webp" width="660" height="1434" alt="Two takes of the same video in one card, with Keep Latest, Keep All and Compare" loading="lazy">
-</div>
-<div class="wrap job">
-<div>
-<h2>Send a copy without the location</h2>
-<p>Take the location off photos and videos before you send them. Pearlkeep reads the copy back to check that it is gone. The photo in your library is never changed.</p>
-<p>You can also make a video small enough for chat or email, or a JPEG for a form.</p>
-</div>
-<img class="phone" src="/img/send.webp" width="660" height="1434" alt="The Send screen: Remove Location, Crop to a Shape, Smaller Video, JPEG for a Form, and a recent copy marked Location removed" loading="lazy">
 </div>
 </section>
 
-<section class="private">
+<section class="shrink" id="videos">
+<div class="stage">
+<div class="clip">
+<video muted loop playsinline preload="none" poster="/img/fall.avif" width="1440" height="810" aria-label="A waterfall in a forest"><source src="/img/fall.mp4" type="video/mp4"></video>
+<p class="size" aria-hidden="true"><b>60</b> MB</p>
+</div>
 <div class="wrap">
-<h2>Your photos never leave your iPhone</h2>
-<div class="three">
-<div><h3>Read on the device</h3><p>Photos, videos and the text in your screenshots are analyzed on your iPhone. They are never uploaded.</p></div>
-<div><h3>No account, no ads</h3><p>There is nothing to sign up for, and no tracking across apps or websites.</p></div>
-<div><h3>Purchases only</h3><p>RevenueCat, the service that checks what you bought, never sees your photos. <a href="/privacy/">Read the policy</a></p></div>
+<h2>578 MB video. <em>Now 60 MB.</em></h2>
+<div class="after">
+<p>A real clip, 1:40 long, 4K saved as 1080p. If the whole screen was the original, the frame is what is left, drawn to scale.</p>
+<dl class="receipt">
+<div class="done"><span class="mini"><img src="/img/shell-back.avif" width="1200" height="1200" alt=""><img class="held" src="/img/fall.avif" width="1440" height="810" alt=""><img src="/img/shell-front.avif" width="1200" height="1200" alt=""></span><dt>Checked</dt><dd>517 MB when you empty the Bin</dd></div>
+<div class="twice"><dt>Before</dt><dd>578 MB</dd></div>
+<div class="twice"><dt>After</dt><dd>60 MB</dd></div>
+<div><dt>Kept</dt><dd>Date</dd></div>
+<div><dt>Original</dt><dd>In the Bin</dd></div>
+</dl>
+<p class="quiet">Pearlkeep reads the small copy back before the original moves to the Bin. If the date, location, favorite or albums differ, both videos stay.</p>
+</div>
+</div>
+<button class="pause" type="button" aria-label="Pause the video" hidden></button>
+</div>
+</section>
+
+<section class="shots" id="similar">
+<div class="wrap">
+<div class="say">
+<h2>Four shots. <em>Keep the best.</em></h2>
+<p>Bursts and near-equal photos come side by side. Pearlkeep marks the best one, and then it waits for you. Try it.</p>
+</div>
+<div class="fan">
+<img class="photo" src="/img/lake-1.avif" width="1360" height="1020" loading="lazy" alt="A boathouse on a mountain lake, first shot">
+<img class="photo" src="/img/lake-2.avif" width="1360" height="1020" loading="lazy" alt="A boathouse on a mountain lake, second shot, marked as the best">
+<img class="photo" src="/img/lake-3.avif" width="1360" height="1020" loading="lazy" alt="A boathouse on a mountain lake, third shot">
+<img class="photo" src="/img/lake-4.avif" width="1360" height="1020" loading="lazy" alt="A boathouse on a mountain lake, fourth shot">
+<span class="chip">Best</span>
+</div>
+<div class="strip" role="group" aria-label="Choose a shot"></div>
+<div class="answers">
+<button type="button" data-do="all">Keep All</button><button type="button" class="main" data-do="one">Keep This One</button><button type="button" data-do="undo" hidden>Undo</button>
+</div>
+<p class="result" role="status">Nothing is selected for you.</p>
+</div>
+<img class="photo stray right" src="/img/card-2378.avif" width="780" height="1040" loading="lazy" alt="">
+</section>
+
+<section class="swipe" id="review">
+<div class="wrap">
+<div class="say">
+<h2>Keep or Bin. <em>One swipe.</em></h2>
+<p>Go through a trip or a month one photo at a time. Right keeps it, left moves it to the Bin. The Bin changes nothing in Photos, and you can undo it at once.</p>
+<p>Next time, Pearlkeep starts from what is new since your last review.</p>
+</div>
+<div class="deck">
+<div class="cards"></div>
+<div class="answers"><button type="button" data-do="bin">Move to Bin</button><button type="button" data-do="later">Later</button><button type="button" class="main" data-do="keep">Keep</button></div>
+<p class="result" role="status">Drag the photo, or use the buttons.</p>
 </div>
 </div>
 </section>
 
-<section class="delete">
+<section class="find" id="screenshots">
 <div class="wrap">
-<h2>Nothing is deleted by surprise</h2>
-<ol class="three steps">
-<li><h3>Bin</h3><p>What you remove waits in Pearlkeep’s Bin. Photos is unchanged, and you can undo it at once.</p></li>
-<li><h3>Delete from Library</h3><p>When you are sure, delete from the Bin. iOS asks you to confirm.</p></li>
-<li><h3>Recently Deleted</h3><p>Photos keeps the items for 30 days. They take up space until then, or until you empty the album.</p></li>
+<div class="say">
+<h2>That receipt? <em>Just type it.</em></h2>
+<p>Pearlkeep reads the text in your screenshots on your iPhone, so you can search it. These six are made up. Try a word that is on one of them.</p>
+<label for="word">Search the screenshots</label>
+<input id="word" type="search" value="receipt" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+<div class="tries"><button type="button">flat white</button><button type="button">platform</button><button type="button">pickup code</button><button type="button">ricotta</button></div>
+<p class="result" role="status">Found in 1 screenshot.</p>
+</div>
+<div class="screens">
+<img class="photo" data-text="coast one week leaving friday 10 july 6 of 11 packing list clothes swimsuits linen shirts light jumper sandals beach towels sun cream snorkel and mask paperback don't forget chargers dog's travel bowl keys to the cottage" src="/img/shot-packing.avif" width="640" height="1391" loading="lazy" alt="Screenshot of a packing list">
+<img class="photo" data-text="your ticket fernline rail intercity 418 train 08:12 11:38 aldermoor high vannet direct date fri 18 sep 2026 coach 6 seat 42 a passenger 1 adult platform 3 class 2nd fl 7q2 88k 418 add to calendar" src="/img/shot-ticket.avif" width="640" height="1391" loading="lazy" alt="Screenshot of a train ticket">
+<img class="photo" data-text="receipt pomelino café cafe saturday 19 december 2026 flat white fresh orange juice shakshuka avocado toast egg almond croissant subtotal 41.10 tip 10% total €45.21 paid by card approved receipt no. 20418 table 7 by the window split the bill" src="/img/shot-receipt.avif" width="640" height="1391" loading="lazy" alt="Screenshot of a café receipt">
+<img class="photo" data-text="parcel ready to pick up arrived today wednesday 16 december pickup code 724 906 locker 18 bottom row in the locker out for delivery at the sorting centre sent pick up before size medium 1.4 kg open the locker" src="/img/shot-parcel.avif" width="640" height="1391" loading="lazy" alt="Screenshot of a parcel pickup code">
+<img class="photo" data-text="sunday ricotta waffles recipe 25 min serves 3 easy ingredients 250 g ricotta 2 eggs 120 g flour 1 lemon zest and juice 2 tbsp sugar 1 tsp baking powder method whisk fold batter bake berries" src="/img/shot-recipe.avif" width="640" height="1391" loading="lazy" alt="Screenshot of a waffle recipe">
+<img class="photo" data-text="port linnet saturday 3 october 17° clear until evening light sea breeze weather today sunday monday tuesday wednesday thursday friday wind 12 km/h sunset 18:46" src="/img/shot-weather.avif" width="640" height="1391" fetchpriority="low" alt="Screenshot of a weather forecast">
+</div>
+</div>
+<img class="photo stray left" src="/img/card-2417.avif" width="780" height="1040" loading="lazy" alt="">
+</section>
+
+<section class="send" id="location">
+<div class="wrap">
+<div class="pair">
+<figure class="photo original"><img src="/img/cove.avif" width="1020" height="1360" loading="lazy" alt="A cliff above a green cove"><figcaption>In your library<b>37.0809, −8.6689</b></figcaption></figure>
+<figure class="photo copy"><img src="/img/cove.avif" width="1020" height="1360" loading="lazy" alt="The copy looks the same as the photo in the library"><figcaption>The copy you send<b class="place">No location found</b></figcaption></figure>
+</div>
+<div class="say">
+<h2>Send the photo. <em>Not the place.</em></h2>
+<p>A photo can carry the exact spot where it was taken. Pearlkeep takes it off the copy, then reads the copy back to check that it is gone. The photo in your library keeps it.</p>
+<label class="switch"><span>Location off</span><input type="checkbox" role="switch" checked></label>
+<p>Always free, for photos and videos, also from the share sheet of other apps. You can make a video small enough for chat or email too.</p>
+</div>
+</div>
+</section>
+
+<section class="library" id="space">
+<div class="wall"><img src="/img/wall.avif" width="2236" height="986" loading="lazy" alt=""></div>
+<div class="wrap">
+<div class="say">
+<h2>See what takes <em>your space.</em></h2>
+<p>Videos, photos and screenshots, each with its size, and first the groups that take the most. Start at the top, and stop whenever you like.</p>
+</div>
+<img class="phone" src="/img/app-library.avif" width="840" height="1825" loading="lazy" alt="The Library screen: 1.9 GB of photos and videos by kind, 711 MB cleaned, and the groups that take the most space">
+</div>
+</section>
+
+<section class="private" id="private">
+<div class="wrap">
+<img src="/img/shell-closed.avif" width="720" height="720" loading="lazy" alt="">
+<h2>Your photos never leave <em>your iPhone.</em></h2>
+<ul>
+<li><h3>Read on the device</h3><p>Photos, videos and the text in your screenshots are analyzed on your iPhone. They are never uploaded.</p></li>
+<li><h3>No account, no ads</h3><p>There is nothing to sign up for, and no tracking across apps or websites. This page has none either.</p></li>
+<li><h3>Purchases only</h3><p>RevenueCat, the service that checks what you bought, never sees your photos. <a href="/privacy/">Read the policy</a></p></li>
+</ul>
+</div>
+</section>
+
+<section class="path" id="deleting">
+<div class="wrap">
+<h2>Nothing is deleted <em>by surprise.</em></h2>
+<ol>
+<li><img class="photo" src="/img/lake-1.avif" width="1360" height="1020" loading="lazy" alt=""><div><h3>Bin</h3><p>What you remove waits in Pearlkeep’s Bin. Photos is unchanged, and you can undo it at once.</p></div></li>
+<li><img class="photo" src="/img/lake-1.avif" width="1360" height="1020" loading="lazy" alt=""><div><h3>Delete from Library</h3><p>When you are sure, delete from the Bin. iOS asks you to confirm.</p></div></li>
+<li><img class="photo" src="/img/lake-1.avif" width="1360" height="1020" loading="lazy" alt=""><div><h3>Recently Deleted</h3><p>Photos keeps the items for 30 days. They take up space until then, or until you empty the album.</p></div></li>
 </ol>
 </div>
 </section>
 
-<section class="price">
+<section class="price" id="price">
 <div class="wrap">
-<h2>Free to start. No weekly plan.</h2>
+<h2>Free to start. <em>No weekly plan.</em></h2>
 <div class="plans">
 <div>
 <h3>Free</h3>
-<ul>
-<li>5 GB of deletes</li>
-<li>3 video shrinks</li>
-<li>5 copies to send</li>
-<li>20 Live Photo conversions</li>
-</ul>
+<dl>
+<div><dt>of deletes</dt><dd>5 GB</dd></div>
+<div><dt>video shrinks</dt><dd>3</dd></div>
+<div><dt>copies to send</dt><dd>5</dd></div>
+<div><dt>Live Photo conversions</dt><dd>20</dd></div>
+</dl>
 <p>From the next month on, each month adds 1 GB, 1 shrink and 2 copies. Unused extras do not roll over. Exact duplicate photos never count. Browsing, restoring and removing a location are always free.</p>
 </div>
 <div class="pro">
+<img src="/img/pearl-black.avif" width="720" height="720" loading="lazy" alt="">
 <h3>Pearlkeep Pro</h3>
-<ul>
-<li><b>$24.99</b> a year</li>
-<li><b>$4.99</b> a month</li>
-<li><b>$39.99</b> once, for Lifetime</li>
-</ul>
+<dl>
+<div><dt>a year</dt><dd>$24.99</dd></div>
+<div><dt>a month</dt><dd>$4.99</dd></div>
+<div><dt>once, for Lifetime</dt><dd>$39.99</dd></div>
+</dl>
 <p>Pro removes the limits. Yearly and Lifetime work with Family Sharing. There is no free trial that turns into a charge. US prices; yours are shown in the app before you buy.</p>
 </div>
+</div>
+</div>
+</section>
+
+<section class="ask" id="questions">
+<div class="wrap">
+<h2>Before you download</h2>
+<div>
+<details><summary>Do deletes also apply to iCloud?</summary><p>Yes. If you use iCloud Photos, a delete applies to all your devices. Deleted items stay in Recently Deleted for 30 days.</p></details>
+<details><summary>What about photos that are only in iCloud?</summary><p>Pearlkeep does not download them for a scan. It shows how many it did not check.</p></details>
+<details><summary>Which iPhones does it work on?</summary><p>Any iPhone with iOS 26.1 or later. It is not on sale in the countries of the European Union yet, and not in mainland China, Russia and Belarus. There is no Android version.</p></details>
+<details><summary>Does a smaller video look the same?</summary><p>Look before you decide: the app compares before and after. Most space writes 4K as 1080p, and Keep 4K stays 4K.</p></details>
+<p><a class="more" href="/support/">More answers</a></p>
+</div>
+</div>
+</section>
+
+<section class="end">
+<div class="wrap">
+<img src="/img/pearl.avif" width="720" height="720" loading="lazy" alt="">
+<h2>Start with your largest video.</h2>
+<div class="download">
+<div>
+<a class="button" href="https://apps.apple.com/app/id6849023666">Get it on the App Store</a>
+<p>Free to start. No account, no ads.</p>
+</div>
+<div class="scan"><img src="/img/get.svg" width="104" height="104" loading="lazy" alt="QR code that opens Pearlkeep in the App Store"><p>Scan it with the Camera of your iPhone.</p></div>
 </div>
 </div>
 </section>
