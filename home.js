@@ -23,7 +23,7 @@ const plural = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;
     addEventListener("resize", draw);
     draw();
     if (!navigator.connection?.saveData) {
-      pause.hidden = false;
+      video.addEventListener("playing", () => { pause.hidden = false; }, { once: true });
       new IntersectionObserver(([entry]) => {
         if (entry.isIntersecting && !isPaused) video.play().catch(() => {}); else video.pause();
       }, { rootMargin: "20%" }).observe(scene);

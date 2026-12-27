@@ -40,6 +40,7 @@ img, video { max-width: 100%; height: auto; display: block; }
 .download { display: flex; align-items: flex-start; gap: 36px; margin-top: 2rem; }
 .download p { font-size: 0.95rem; color: var(--muted); }
 .download > div:first-child { flex: none; }
+.download > div:first-child p { white-space: nowrap; }
 .scan { display: flex; align-items: center; gap: 16px; }
 .scan img { border-radius: 12px; flex: none; }
 .scan p { margin: 0; max-width: 9rem; }
