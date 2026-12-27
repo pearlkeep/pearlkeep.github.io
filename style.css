@@ -28,7 +28,15 @@ img { max-width: 100%; height: auto; display: block; }
 .shell { width: 150px; margin: 0 0 16px -8px; }
 .lead { font-size: 1.2rem; }
 .hero .lead { color: #e2f2f6; max-width: 34rem; }
-.soon { font-weight: 600; }
+.button { display: inline-block; padding: 13px 24px; border-radius: 999px; background: var(--ink); color: var(--bg); font-weight: 650; text-decoration: none; }
+.button:hover { opacity: 0.88; }
+.hero .button { background: #fff; color: #0a3a4c; }
+.hero .button:focus-visible { outline-color: #fff; }
+.download { display: flex; align-items: center; gap: 36px; margin-top: 1.8rem; }
+.download p { margin-top: 0.7rem; color: #e2f2f6; font-size: 0.95rem; }
+.scan img { border-radius: 12px; }
+.hero .scan { display: flex; align-items: center; gap: 14px; }
+.hero .scan p { margin: 0; max-width: 9rem; }
 .phone { width: min(300px, 78vw); margin: 0 auto; border-radius: 44px; border: 8px solid #0b0c0d; background: #0b0c0d; }
 
 .job { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding-top: 88px; }
@@ -69,6 +77,8 @@ table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 th, td { text-align: left; vertical-align: top; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--line); }
 .lost { text-align: center; }
 .lost img { margin: 0 auto 16px; }
+.get > img { border-radius: 22%; }
+.get .scan { margin-top: 2.4rem; }
 
 footer { border-top: 1px solid var(--line); }
 footer > div { padding-top: 28px; padding-bottom: 40px; }
@@ -84,4 +94,6 @@ footer nav a { padding: 10px 0; text-decoration: none; }
   .job { gap: 32px; padding-top: 64px; }
   .flip > div { order: 0; }
   .three { gap: 28px; }
+  /* The person already holds a phone. */
+  .scan, .hero .scan { display: none; }
 }
