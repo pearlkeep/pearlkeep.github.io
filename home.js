@@ -4,10 +4,10 @@ const $$ = (query, from = document) => [...from.querySelectorAll(query)];
 const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const plural = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;
 
-// 1. The shrink. The frame follows the scroll, and its area is to scale: 60 of 578 MB.
+// 1. The shrink. The frame follows the scroll, and its area is to scale: 121 of 578 MB.
 {
   const scene = $(".shrink"), size = $(".size b"), video = $("video", scene), pause = $(".pause");
-  const before = 578, after = 60;
+  const before = 578, after = 121;
   let waiting = false, isPaused = false;
   const draw = () => {
     waiting = false;
